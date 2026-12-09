@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JARVIS — Estudio de IA</title>
+    <meta
+      name="description"
+      content="Plataforma para crear asistentes de inteligencia artificial personalizados y conversar con razonamiento profundo, búsqueda web en vivo, análisis de imágenes y voz."
+    />
+    <meta property="og:title" content="JARVIS — Estudio de IA" />
+    <meta
+      property="og:description"
+      content="Plataforma para crear asistentes de inteligencia artificial personalizados y conversar con razonamiento profundo, búsqueda web en vivo, análisis de imágenes y voz."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0f766e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="JARVIS" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      window.__jarvisDeferredPrompt = null;
+      window.addEventListener("beforeinstallprompt", function (e) {
+        e.preventDefault();
+        window.__jarvisDeferredPrompt = e;
+        window.dispatchEvent(new CustomEvent("jarvis-pwa-prompt-ready"));
+      });
+      window.addEventListener("appinstalled", function () {
+        window.__jarvisDeferredPrompt = null;
+        window.dispatchEvent(new CustomEvent("jarvis-pwa-installed"));
+      });
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 antialiased selection:bg-teal-700/15 selection:text-teal-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

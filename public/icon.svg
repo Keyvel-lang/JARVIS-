@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F766E" />
+  <circle cx="256" cy="256" r="184" stroke="#5EEAD4" stroke-opacity="0.32" stroke-width="6" />
+  <circle cx="256" cy="256" r="154" stroke="#99F6E4" stroke-opacity="0.2" stroke-width="3" stroke-dasharray="18 12" />
+  <text
+    x="256"
+    y="286"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="148"
+    font-weight="700"
+    letter-spacing="4"
+  >JV</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS — Estudio de IA",
+  "description": "Plataforma para crear asistentes de inteligencia artificial personalizados y conversar con razonamiento profundo, búsqueda web en vivo, análisis de imágenes y voz.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
